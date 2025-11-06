@@ -1,0 +1,81 @@
+/* ProgressTracker.css */
+.progress-container {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 20px;
+  font-family: inherit;
+}
+
+h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 18px;
+}
+
+.selector-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  display: grid;
+  gap: 12px;
+  max-width: 680px;
+  margin: 0 auto 18px;
+}
+
+.selector-card label {
+  font-weight: 600;
+  color: #333;
+}
+
+.selector-card select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+button.primary {
+  background: #2d71b6;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button.muted {
+  background: transparent;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.loading-inline {
+  color: #646cff;
+  font-weight: 600;
+}
+
+.error {
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+.muted {
+  color: #666;
+}
+
+.progress-placeholder {
+  text-align: center;
+  margin-top: 18px;
+  color: #666;
+}

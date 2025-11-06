@@ -1,0 +1,138 @@
+/* src/components/StudentForm.css */
+
+.form-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.form-card h3 {
+  text-align: center;
+  color: #2d71b6;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2d71b6;
+  box-shadow: 0 0 4px rgba(45, 113, 182, 0.3);
+}
+
+button {
+  background: #2d71b6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #1e5890;
+}
+
+.status-success {
+  color: #2e7d32;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.status-error {
+  color: #d32f2f;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* ✨ Fade-in and button animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.form-card {
+  animation: fadeIn 0.5s ease;
+}
+
+button {
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* Success / error fade-in */
+.status-success,
+.status-error {
+  animation: fadeIn 0.4s ease;
+}
+
+/* ✨ Fade-in + Fade-out for status messages */
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+}
+
+.status-success,
+.status-error {
+  animation: fadeInOut 3s ease forwards;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+
+/* ✅ Responsive Design */
+@media (max-width: 600px) {
+  .form-card {
+    padding: 18px;
+  }
+
+  .form-card h3 {
+    font-size: 1.2rem;
+  }
+
+  input,
+  select,
+  button {
+    font-size: 0.95rem;
+  }
+
+  button {
+    padding: 9px 12px;
+  }
+}

@@ -1,0 +1,441 @@
+/* Global Buttons */
+.btn-primary {
+  background-color: #c19a3b;
+  border-color: #c19a3b;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #a88631;
+  border-color: #a88631;
+}
+
+
+/* Hero Section */
+
+.hero-premium {
+  position: relative;
+  height: 100vh;
+  background: url("/assets/quran-hero.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Dark overlay for clarity */
+.hero-premium .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(1px);
+  z-index: 1;
+}
+
+/* Foreground content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  animation: fadeIn 1.5s ease-in;
+}
+
+/* Heading + text styling */
+.hero-content h1 {
+  font-size: 3rem;
+  color: #f1f1f1;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  color: #f1f1f1;
+}
+
+/* Buttons */
+.hero-content .btn {
+  margin-top: 10px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.hero-content .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Animation (not used since we are using framer motion in jsx file)*/
+/* @keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+} */
+
+/* Features Section */
+.features-section {
+  background-color: #f8f9fa;
+}
+
+.feature-card {
+  border: none;
+  border-radius: 1rem;
+  height: 100%;
+  padding: 2rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* keeps icon, title, text vertically aligned */
+  align-items: center; /* centers content horizontally */
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.feature-card:hover i {
+  transform: scale(1.15);
+}
+
+.features-section h2 {
+  color: #212529;
+}
+
+.features-section p {
+  color: #555;
+  font-size: 1rem;
+  flex-grow: 1;
+}
+
+
+.feature-card h5 {
+  margin-top: 1rem;
+  min-height: 2.5rem; /* keeps all titles at same height */
+}
+
+.icon-theme {
+  color: #a88631; /* same premium green-teal as Why Choose */
+}
+
+/* How It Works Section */
+.how-section {
+  background-color: #ffffff;
+}
+
+.how-section .steps p {
+  line-height: 1.7;
+  text-align: justify;
+  max-width: 90%;
+}
+
+.how-image {
+  width: 85%;
+  max-width: 420px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* About Section */
+.about-section {
+  position: relative;
+  background-color: #f9fafb; /* used if the background image doesn't load */
+  background: url("/assets/quran-texture1.jpg") center/cover no-repeat;
+}
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/assets/quran-texture1.jpg") center/cover no-repeat;
+  opacity: 0.72; /* much cleaner */
+  z-index: -1;
+}
+
+.about-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+.about-image {
+  width: 85%;
+  max-width: 400px;
+  max-height: 450px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Text styling */
+.about-section h4 {
+  color: #1a1a1a;
+}
+
+.about-text {
+  max-width: 90%;
+}
+
+.about-section p {
+  line-height: 1.7;
+  text-align: justify;
+  max-width: 90%;
+}
+
+.about-underline {
+  width: 90px;
+  height: 2px;
+  margin: 8px auto 10px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(0, 0, 0, 0.25),
+    transparent
+  );
+  border-radius: 2px;
+  transform-origin: center;
+}
+
+/* WHY CHOOSE SECTION */
+.why-section {
+  background-color: #f9fafb;
+}
+
+.why-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f9fafb 100%);
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+  border-color: rgba(82,121,111,0.18);
+}
+
+.why-section h2 {
+  margin-bottom: 0.6rem;
+}
+
+.why-section p {
+  max-width: 700px;
+  margin: 0.5rem auto;
+}
+
+.why-card:hover .icon-theme {
+  transform: scale(1.08);
+  transition: transform 0.3s ease;
+}
+
+/* PREMIUM TESTIMONIAL SECTION */
+.testimonials-premium {
+  position: relative;
+  padding: 80px 0;
+  background: url("/assets/quran-bg-dark.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+}
+
+.testimonials-premium .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(1px);
+
+}
+
+/* Heading underline - for dark bg */
+.about-underline-light {
+  width: 110px;
+  height: 2px;
+  margin: 10px auto 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+  border-radius: 2px;
+  transform-origin: center;
+}
+
+/* Glass card */
+.testimonial-glass {
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  color: rgb(255, 255, 255);
+}
+
+/* Text */
+.testimonial-text {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  max-width: 90%;
+  margin: 0 auto;
+  color: #f1f1f1;
+}
+
+/* Stars */
+.star-icon {
+  color: #ffd166;
+}
+
+/* Carousel Arrows */
+.carousel-arrow {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  padding: 8px 10px;
+  border-radius: 50%;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.carousel-arrow:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.08);
+}
+
+/* Contact / Feedback Section */
+.contact-section {
+  background-color: #fbfdfe; /* very light, restful */
+
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+}
+
+.contact-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  border: 1px solid rgba(17, 24, 39, 0.04);
+  backdrop-filter: blur(12px);
+  padding: 1.4rem 1.6rem !important;
+}
+
+/* Form controls — match visual style used across site */
+.contact-card .form-control {
+  border-radius: 10px;
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  padding: 0.5rem 0.75rem;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.contact-card .form-control:focus {
+  outline: none;
+  border-color: #C8A548;
+  box-shadow: 0 6px 18px rgba(168, 134, 49, 0.25);
+}
+
+.contact-card .form-control:focus::placeholder {
+  color: rgba(168, 134, 49, 0.6); /* soft gold placeholder */
+}
+
+/* Button style (keeps Bootstrap look but slightly rounded) */
+.contact-card .btn {
+  border-radius: 10px;
+  padding: 0.55rem 1.05rem;
+}
+
+/* Alerts spacing */
+.contact-card .alert {
+  margin-bottom: 1rem;
+}
+
+/* Small text style */
+.contact-card small.text-muted {
+  font-size: 0.85rem;
+  color: #6b7280; /* muted gray */
+}
+
+.contact-section h2 {
+  margin-bottom: 0.4rem !important;
+}
+
+.contact-section p {
+  margin-bottom: 1rem !important;
+}
+
+.left-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 35vh;
+}
+
+/* ✅ Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .hero-content .btn {
+    width: 80%;
+    margin: 8px 0;
+  }
+
+  .features-section {
+    padding: 36px 0;
+  }
+
+  .feature-card {
+    padding: 18px;
+  }
+
+  .about-image {
+    max-width: 70%;
+    max-height: 300px;
+    margin-bottom: 20px;
+  }
+
+  .about-section h4 , 
+  .about-section p ,
+  .how-section .steps {
+    margin: 10px;
+  }
+
+  .how-image {
+    height: 300px;
+    max-width: 80%;
+  }
+
+  .why-card {
+    padding: 1.4rem;
+  }
+
+  .testimonial-text {
+    font-size: 1rem;
+  }
+  .testimonial-glass {
+    padding: 2rem;
+  }
+
+  .contact-card {
+    padding: 1rem;
+  }
+
+  .contact-card .form-control {
+    padding: 0.7rem 0.8rem;
+  }
+
+  .left-card {
+    height: auto;
+    margin-bottom: 20px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 991px) {
+    .about-image {
+        height: 500px;
+    }
+}

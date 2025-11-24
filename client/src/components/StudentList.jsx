@@ -69,7 +69,7 @@ function StudentList() {
     );
 
   return (
-    <div className="container">
+    <div className="student-container">
       <h2>Student Tracker</h2>
 
       {/* Student Form */}

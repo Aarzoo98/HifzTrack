@@ -1,0 +1,137 @@
+/* ================================
+   Footer Styling (Dark Premium)
+================================ */
+.footer-section {
+  background: #000000;
+  color: rgba(255, 255, 255, 0.85);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+}
+
+/* If later you want a texture, set background-image here */
+.footer-section.with-texture {
+  background-image: url("/assets/footer-image1.jpg");
+  background-size: cover;
+  background-blend-mode: overlay;
+}
+
+/* Logo */
+.footer-logo {
+  font-weight: 700;
+  color: #c8a548; /* gold */
+}
+
+/* Text */
+.footer-text {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Section Headings */
+.footer-heading {
+  color: #c8a548;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+/* Link list */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.4rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.footer-links a:hover {
+  color: #c8a548;
+}
+
+/* Contact line */
+.footer-contact {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* Social icons */
+.footer-social a {
+  color: rgba(255, 255, 255, 0.75);
+  transition: 0.25s;
+}
+
+.footer-social a:hover {
+  color: #c8a548;
+  text-shadow: 0 0 6px rgba(200,165,72,0.6);
+}
+
+/* Divider */
+.footer-divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.footer-mini-divider {
+width: 40px;
+  height: 1px;
+  background-color: rgba(255,255,255,0.4);
+}
+
+/* Copyright */
+.footer-copy {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.footer-quote {
+  font-size: 1.15rem;
+  font-weight: 500;
+  font-style: italic;
+  opacity: 0.95;
+  margin-top: 0.5rem;
+  animation: fadeUp 1.2s ease forwards;
+  opacity: 0;
+  text-shadow: 0 0 6px rgba(200,165,72,0.4);
+}
+
+.footer-quote.animate {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .footer-contact {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-contact span {
+        margin-top: 0.4rem;
+  }
+  .footer-social {
+    justify-content: center;
+    margin-top: 0.6rem;
+  }
+}

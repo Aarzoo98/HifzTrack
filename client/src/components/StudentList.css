@@ -1,9 +1,9 @@
 /* src/components/StudentList.css */
-.container {
+.student-container {
   max-width: 750px;
   margin: 30px auto;
   padding: 25px;
-  background-color: #ffffff; /* white card */
+  /* background-color: #ffffff;  */
   border-radius: 16px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
@@ -112,7 +112,7 @@ ul.student-list li span {
   }
 }
 
-.container {
+.student-container {
   animation: fadeIn 0.5s ease-in-out;
 }
 
@@ -155,7 +155,7 @@ ul.student-list li:nth-child(even) {
 
 /* ✅ Responsive Design */
 @media (max-width: 600px) {
-  .container {
+  .student-container {
     padding: 16px;
     margin: 20px 10px;
   }

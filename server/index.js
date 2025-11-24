@@ -355,6 +355,39 @@ app.delete('/progress/:id', async (req, res) => {
   }
 });
 
+// POST /contact
+// Save contact form submissions to the database
+app.post('/contact', async (req, res) => {
+  try {
+    const { name, email, message } = req.body;
+
+    // Validation
+    if (!name || typeof name !== "string") {
+      return res.status(400).json({ error: "Name is required" });
+    }
+    if (!email || typeof email !== "string") {
+      return res.status(400).json({ error: "Valid email is required" });
+    }
+    if (!message || typeof message !== "string") {
+      return res.status(400).json({ error: "Message cannot be empty" });
+    }
+
+    // Insert into DB
+    await query(
+      `INSERT INTO contact_messages (name, email, message)
+       VALUES ($1, $2, $3)`,
+      [name, email, message]
+    );
+
+    res.status(201).json({ success: true, message: "Message saved successfully" });
+
+  } catch (err) {
+    console.error('❌ Error saving contact form:', err);
+    res.status(500).json({ error: "Database error" });
+  }
+});
+
+
 // Start the server
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);

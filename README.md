@@ -34,61 +34,66 @@ It consists of a React frontend (Vite) and an Express + PostgreSQL backend.
 ```bash
 git clone https://github.com/your-username/hifztrack.git
 cd hifztrack
+```
 
-2. Server setup
+### 2. Server setup
 ```bash
 cd server
 npm install
+```
 
-Create a .env file in the server folder with your database credentials:
-
+Create a `.env` file in the server folder with your database credentials:
+```ini
 DB_USER=your_username
 DB_HOST=localhost
 DB_NAME=hifztrack
 DB_PASSWORD=your_password
 DB_PORT=5432
+```
 
 Start the backend:
 ```bash
 nodemon index.js
+```
 
-3. Client setup
+### 3. Client setup
 ```bash
 cd ../client
 npm install
 npm run dev
+```
 
 Then open:
 👉 http://localhost:5173
 
-🔌 API (important endpoints)
+## 🔌 API (important endpoints)
 
-Students
+**Students**
 
-GET /students — list students
+- `GET /students` — list students
 
-POST /students — create student
+- `POST /students` — create student
 
-PUT /students/:id — update student
+- `PUT /students/:id` — update student
 
-DELETE /students/:id — delete student
+- `DELETE /students/:id` — delete student
 
-Hifz Progress
+**Hifz Progress**
 
-GET /progress? (filter/paginate) — list progress entries (with query params)
+- `GET /progress?` (filter/paginate) — list progress entries (with query params)
 
-GET /progress/:student_id — list progress for one student
+- `GET /progress/:student_id` — list progress for one student
 
-POST /progress — add progress
+- `POST /progress` — add progress
 
-PATCH /progress/:id — update progress entry
+- `PATCH /progress/:id` — update progress entry
 
-DELETE /progress/:id — delete progress entry
+- `DELETE /progress/:id` — delete progress entry
 
-The frontend Axios instance client/src/api/axios.js should point to your backend base URL (e.g. http://localhost:3000). You can use a frontend .env (ignored) to store the base URL.
+The frontend Axios instance `client/src/api/axios.js` should point to your backend base URL (e.g. `http://localhost:3000`). You can use a frontend `.env` (ignored) to store the base URL.
 
-🗄️ Folder Structure
-
+## 🗄️ Folder Structure
+```pgsql
 📦 HIFZTRACK
 ├── 📄 .gitignore
 ├── 📄 README.md
@@ -142,13 +147,13 @@ The frontend Axios instance client/src/api/axios.js should point to your backend
 │   └── 📂 migrations/         # (optional)
 │
 └── 📄 package.json            # (optional root-level if you ever add one)
+```
 
+## 🛡 Security: environment variables & gitignore
 
-🛡 Security: environment variables & gitignore
-
-Make sure you do not commit server/.env. Put this in the root .gitignore (example snippet):
-Inside .gitignore:
-
+Make sure you **do not** commit `server/.env`. Put this in the root `.gitignore` (example snippet):
+**Inside .gitignore:**
+```gitignore
 # Root ignore
 node_modules/
 .env
@@ -160,22 +165,22 @@ client/.env
 /server/node_modules
 /client/dist
 /client/build
+```
 
+(Your root `.gitignore` should already include these — verify before committing.)
 
-(Your root .gitignore should already include these — verify before committing.)
+## 🚀 Future Plans
 
-🚀 Future Plans
+- Add authentication (teacher/student login)
 
-Add authentication (teacher/student login)
+- Include visual progress charts
 
-Include visual progress charts
+- Enable data export (PDF/Excel)
 
-Enable data export (PDF/Excel)
+- Implement Tailwind CSS for modern UI
 
-Implement Tailwind CSS for modern UI
+## ✨ Author
 
-✨ Author
-
-Aarzoo
+**Aarzoo**
 👩‍💻 Full Stack Developer | Hafiz-e-Quran | Educator
 📍 Mangalore, India
